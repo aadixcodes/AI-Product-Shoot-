@@ -1,0 +1,5 @@
+{
+  "name": "AI Photoshoot Generator",
+  "description": "Upload a product image and generate six high-quality, diverse photoshoot variations with different backgrounds, lighting, and styles. The AI analyzes the product to create suitable scenes.",
+  "requestFramePermissions": []
+}
